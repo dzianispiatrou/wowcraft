@@ -70,7 +70,7 @@ INTERNAL_BUYLIST = {
     [33448] = 180000,  --Runic Mana Potion
     [42545] = 180250,  --Runic Mana Injector
     [37567] = 119074.99999999999,  --Healing Injector Kit
-    [33447] = 20000,  --Runic Healing Potion
-    [41166] = 25953.749999999996,  --Runic Healing Injector
+    [33447] = 30000,  --Runic Healing Potion
+    [41166] = 35953.75,  --Runic Healing Injector
     [39681] = 20000,  --Handful of Cobalt Bolts
 }
